@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Template</title>
+    <style>
+        .container {
+            display: grid;
+            grid-template-columns: [cline1] 100px [cline2] auto [cline3] 100px [cline3];
+            grid-template-rows: [rline1] 50px [rline2] auto [rline3] 100px [rline4];
+        }
+        .content {
+            background-color: rgb(240, 21, 226);
+            border: 2px solid blue;
+            padding: 10px;
+            margin: 10px;
+        }
+        .header {
+            background-color: aqua;
+            grid-column-start: cline1;
+            grid-column-end: cline4;
+            grid-row-start: rline1;
+            grid-row-end: rline2;
+        }
+        .footer {
+            background-color: aqua;
+            grid-column-start: cline1;
+            grid-column-end: cline4;
+            grid-row-start: rline3;
+            grid-row-end: rline4;
+        }
+        .content {
+            background-color: rgb(251, 16, 188);
+            grid-column-start: cline2;
+            grid-column-end: cline3;
+            grid-row-start: rline2;
+            grid-row-end: rline3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            Selamat Datang di My Website
+        </div>
+        <div class="content">    
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Culpa eligendi nesciunt rerum ducimus assumenda mollitia incidunt, quo modi excepturi, vel unde quibusdam aliquid repellendus in amet, consequatur fugit? Quos, amet!</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum corrupti ab similique necessitatibus pariatur reiciendis amet impedit ipsum praesentium, officia deserunt perferendis eos illo delectus, odit veritatis. Ea, minus odio?</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Enim minus, porro assumenda rerum voluptate dolor ratione voluptates asperiores repellendus rem dolorum laboriosam perferendis nemo nam qui! Accusantium quia dolorum hic!</p>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Provident ipsum nam sit, sunt dolore alias veritatis quis? Eos tempora sed animi fugit praesentium corporis, et, atque ab sint nemo eius!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate quod minus rerum velit. Molestiae voluptates, velit, consequatur quidem unde placeat non eius fugiat illo sunt mollitia doloribus similique fugit laudantium.</p>
+        </div>
+        <div class="footer">
+            Develop With All love By Pradipta
+        </div>
+    </div>
+</body>
+</html>

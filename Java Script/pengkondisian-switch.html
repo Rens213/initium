@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penggunaan Pengkondisian Switch</title>
+</head>
+<body>
+    <script>
+        // // pop up untuk user
+        // let angka = prompt('masukkan angka');
+
+        // // pengkondisian menggunakan switch
+        // switch(angka) {
+        //     case '1' :
+        //         alert('Anda memasukkan angka 1')
+        //         break;
+        //     case '2' :
+        //         alert('Anda memasukkan angka 2')
+        //         break;
+        //     case '3' :
+        //         alert('Anda memasukkan angka 3')
+        //         break;         
+        //     default :
+        //         alert('Angka yang anda masukkan salah')
+        //         break;    
+        // }
+
+        // pop up untuk user
+        let item = prompt('masukkan nama makanan / minuman: (cth: nasi, daging, susu, burger, softdrink)');
+
+        // pengkondisian menggunakan switch
+        switch(item) {
+            case 'nasi' :
+            case 'daging' :
+            case 'susu' :
+                alert('Makanan / Minuman Anda SEHAT!')
+                break;
+            case 'burger' :
+            case 'softdrink':
+                alert('Makanan / Minuman Anda TIDAK SEHAT!!')
+            default :
+                alert('Anda Memasukkan Makanan / Minuman Yang Salah')
+                break;    
+        }    
+    </script>
+</body>
+</html>

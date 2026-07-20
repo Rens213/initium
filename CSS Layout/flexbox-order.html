@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox Order</title>
+    <style>
+        .content {
+            background-color: aqua;
+            border: 2px solid blue;
+            width: 200px;
+            margin: 10px;
+            padding: 10px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content" style="order: 3;">
+            <h1>Ini konten 1</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cumque, illo fugiat dolores mollitia officia nemo! Molestiae inventore ipsa excepturi laborum a pariatur in, sit assumenda, quas exercitationem repudiandae, velit nostrum?</p>
+        </div>
+
+        <div class="content" style="order: 2;">
+            <h1>Ini konten 2</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cumque, illo fugiat dolores mollitia officia nemo! Molestiae inventore ipsa excepturi laborum a pariatur in, sit assumenda, quas exercitationem repudiandae, velit nostrum?</p>
+        </div>
+
+        <div class="content" style="order: 1;">
+            <h1>Ini konten 3</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cumque, illo fugiat dolores mollitia officia nemo! Molestiae inventore ipsa excepturi laborum a pariatur in, sit assumenda, quas exercitationem repudiandae, velit nostrum?</p>
+        </div>
+    </div>
+</body>
+</html>

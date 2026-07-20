@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengaplikasian Looping & Pengkondisian dalam Game Suwit Jawa</title>
+</head>
+<body>
+    <script>
+        let tanya = true;
+        while (tanya) {
+        // menangkap pilihan player
+        let p = prompt('pilih: gajah, semut, orang');
+
+        // menangkap pilihan computer
+        // membangkitkan bilangan random
+        let comp = Math.random();
+
+        if (comp < 0.34) {
+            comp = 'gajah';
+        }
+        else if(comp >=0.34 && comp < 0.67) {
+            comp = 'orang';
+        }
+        else {
+            comp = 'semut';
+        }
+
+        let hasil = ''
+        // menentukan rules
+        if (p == comp) {
+            hasil = 'SERI!';
+        } else if(p == 'gajah') {
+        hasil = (comp== 'orang') ? 'MENANG!' : 'KALAH!';
+        } else if(p == 'orang') {
+            hasil = (comp = 'semut') ? 'MENANG' : 'KALAH!';
+        } else if(p == 'semut') {
+            hasil = (comp == 'gajah') ? 'KALAH!' : 'MENANG!';
+        }
+        else {
+            hasil = 'Memasukkan Pilihan Yang Salah!';
+        }
+
+        // tampilkan hasilnya
+        alert('Kamu Memilih: ' + p + ' & Komputer memilih: ' + comp + '\nMaka hasilnya: Kamu ' + hasil);
+        tanya = confirm('LAGI GA???');
+    }
+    alert('Thanks For Play The Game.')    
+    </script>
+</body>
+</html>

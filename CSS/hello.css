@@ -1,0 +1,13 @@
+@layer a {
+    h1 {
+    color:red;
+    font-size: 20px;
+    }
+}
+    
+@layer b {
+    h2 {
+    color:aqua;
+    font-size: 15px;
+  }
+}

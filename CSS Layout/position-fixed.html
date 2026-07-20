@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relative Position</title>
+    <style>
+        .content {
+            background-color: aqua;
+            width: 200px;
+            height: 200px;
+            display: inline-block;
+        }
+        .content2 {
+            background-color: bisque;
+            position: fixed;
+            top: 200px;
+            left: 200px;
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <div class="content content1">
+        <h1>Content 1</h1>
+    </div>
+    <div class="content content2">
+        <h1>Content 2</h1>
+    </div>
+    <div class="content content3">
+        <h1>Content 3</h1>
+    </div>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Atque quia rem, nesciunt numquam odit deleniti, quam quasi quibusdam pariatur porro at magni quis voluptatem repellendus quos molestias dolorum officia cumque!</p>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Aliquam ex quam amet, laboriosam, natus soluta nesciunt sit in et vel tenetur laudantium possimus eveniet non exercitationem reprehenderit corporis. Aut, pariatur.</p>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attribute Value Selector</title>
+    <style>
+        [title*="belajar"] {
+            color: green;
+        }
+
+        .article[title*="belajar"] {
+            color: cadetblue;
+        }
+    </style>
+</head>
+<body>
+    <p title="belajar pemrograman">Ini Dipilih</p>
+    <p title="belajarpemrograman">Ini Dipilih</p>
+    <p title="belajar-pemrograman">Ini Dipilih</p>
+    <p title="belajar">Ini Dipilih</p>
+    <p title="pemrograman-belajar">Ini Dipilih</p>
+
+    <article title="belajar1">
+        <p>Dipilih Juga Dong</p>
+    </article>
+    <article>
+        <p>Yah Ga Dipilih</p>
+    </article>
+</body>
+</html>
